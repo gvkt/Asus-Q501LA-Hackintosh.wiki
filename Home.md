@@ -27,12 +27,14 @@ Only if you were using the files from the original repository that worked for th
 ### Before update:
 
 All of the following required files are in EFI.zip
+
 1. Install the two FakePCIID kexts (required) and the latest touchpad driver (optional) directly into /S/L/E using kext utility.
 2. Copy the config.plist into the existing Clover EFI folder in the EFI partition to replace the current config.plist there.
 3. Copy SSDT-5.aml to the Clover ACPI patched folder on the EFI partition and delete the SSDT-1.aml from the previous installation
 4. Reboot still with 10.10.0 or 10.10.1. Everything should work and About this Mac should show Intel HD 4400 1536 MB as the Graphics. There should be no graphics glitches after login (there will still be some minor graphics glitches during boot) and both transparency and graphics acceleration should work (cursor movement will be very sluggish without it)
 ### Update to 10.10.2 using the update installer from App Store
 ### After update
+
 1. The graphics should work correctly as before the update
 2. Install AppleHDA.kext from this repository using kext utility as the 10.10.2 update will install a new native one and the audio patches will be lost
 3. Enable the Audio patching in config.plist copied above by removing the disabled: string before the names of the Apple drivers in each of the appropriately commented audio kext patching sections.

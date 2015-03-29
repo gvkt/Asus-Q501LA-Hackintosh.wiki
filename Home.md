@@ -32,7 +32,9 @@ All of the following required files are in EFI.zip
 2. Copy the config.plist into the existing Clover EFI folder in the EFI partition to replace the current config.plist there.
 3. Copy SSDT-5.aml to the Clover ACPI patched folder on the EFI partition and delete the SSDT-1.aml from the previous installation
 4. Reboot still with 10.10.0 or 10.10.1. Everything should work and About this Mac should show Intel HD 4400 1536 MB as the Graphics. There should be no graphics glitches after login (there will still be some minor graphics glitches during boot) and both transparency and graphics acceleration should work (cursor movement will be very sluggish without it)
+
 ### Update to 10.10.2 using the update installer from App Store
+
 ### After update
 
 1. The graphics should work correctly as before the update
